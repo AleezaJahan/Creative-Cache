@@ -1,0 +1,14 @@
+package com.petgame;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication // <-- Tells Spring Boot this is the main class
+public class Main {
+
+    // The main entry point for the Java application
+    public static void main(String[] args) {
+        SpringApplication.run(Main.class, args);
+    }
+
+}

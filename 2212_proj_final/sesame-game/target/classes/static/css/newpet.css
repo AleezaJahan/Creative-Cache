@@ -1,0 +1,233 @@
+/* Reset and base font */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Broken Console', sans-serif;
+}
+
+.main-screen {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('../2212_ui_assets/background/bg_dark.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Title Container */
+.title-container {
+    margin-top: 100px;
+    text-align: center;
+    color: #fff;
+}
+
+.game-title {
+    font-size: 50px;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(216, 255, 99, 0.5);
+}
+
+/* Pets Container */
+.pets-container {
+    flex: 1;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Pet Button */
+.pet-btn {
+    width: 200px;
+    height: 200px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s ease;
+}
+
+.pet-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Cookie Monster Button */
+#cmBtn img {
+    content: url('../2212_ui_assets/buttons/new_cm.png');
+}
+
+#cmBtn:hover img {
+    content: url('../2212_ui_assets/buttons/new_cm_hover.png');
+}
+
+/* Oscar the Grouch Button */
+#otgBtn img {
+    content: url('../2212_ui_assets/buttons/new_otg.png');
+}
+
+#otgBtn:hover img {
+    content: url('../2212_ui_assets/buttons/new_otg_hover.png');
+}
+
+/* Count von Count Button */
+#cvcBtn img {
+    content: url('../2212_ui_assets/buttons/new_cvc.png');
+}
+
+#cvcBtn:hover img {
+    content: url('../2212_ui_assets/buttons/new_cvc_hover.png');
+}
+
+.pet-btn:hover {
+    transform: scale(1.1);
+}
+
+.pet-btn:active {
+    transform: scale(0.95);
+}
+
+/* Exit Button */
+.exit-btn {
+    margin-bottom: 50px;
+    width: 200px;
+    height: 60px;
+    border: none;
+    background: url('../2212_ui_assets/buttons/exit.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease;
+}
+
+/* Hover effect for Exit button */
+.exit-btn:hover {
+    background-image: url('../2212_ui_assets/buttons/exit_down.png');
+    transform: scale(1.1);
+}
+
+.exit-btn:active {
+    transform: scale(0.95);
+}
+
+/*--------------------------------*/
+
+/* Cookie Monster button styling */
+.cm-btn {
+    margin-top: 200px;
+    margin-inline-start: 21%;
+    margin-right: -15%;
+    position: relative;
+    display: inline-block;
+    width: 215px;      /* Adjust width as desired */
+    height: 350px;      /* Adjust height as desired */
+    border: none;
+    background: url('/../../2212_ui_assets/buttons/new_cm.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white; }
+/* Hover effect for Pet button */
+.cm-btn:hover {
+    background-image: url('/../../2212_ui_assets/buttons/new_cm_hover.png'); }
+
+/* Oscar the Grouch button styling */
+.otg-btn {
+    margin-top: 200px;
+    margin-inline-start: 21%;
+    margin-right: -15%;
+    position: relative;
+    display: inline-block;
+    width: 215px;      /* Adjust width as desired */
+    height: 350px;      /* Adjust height as desired */
+    border: none;
+    background: url('/../../2212_ui_assets/buttons/new_otg.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white; }
+/* Hover effect for Pet button */
+.otg-btn:hover {
+    background-image: url('/../../2212_ui_assets/buttons/new_otg_hover.png'); }
+
+/* Count Von Count button styling */
+.cvc-btn {
+    margin-top: 200px;
+    margin-inline-start: 21%;
+    margin-right: -15%;
+    position: relative;
+    display: inline-block;
+    width: 215px;      /* Adjust width as desired */
+    height: 350px;      /* Adjust height as desired */
+    border: none;
+    background: url('/../../2212_ui_assets/buttons/new_cvc.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white; }
+/* Hover effect for Pet button */
+.cvc-btn:hover {
+    background-image: url('/../../2212_ui_assets/buttons/new_cvc_hover.png'); }  
+
+/*--------------------------------------------------------------------------*/
+
+/* Top icons in the top right corner */
+.top-icons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Icon styling */
+.icon {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* Settings menu styling */
+.settings-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.name-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.pet-name-input {
+    width: 300px;
+    height: 40px;
+    padding: 8px 16px;
+    font-size: 18px;
+    border: 2px solid #d8ff63;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    font-family: 'Broken Console', sans-serif;
+    text-align: center;
+}
+
+.pet-name-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.pet-name-input:focus {
+    outline: none;
+    border-color: #fff;
+    box-shadow: 0 0 10px rgba(216, 255, 99, 0.5);
+}

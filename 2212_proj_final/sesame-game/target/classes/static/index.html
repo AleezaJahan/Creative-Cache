@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sesame Pets</title>
+  <!-- Broken Console Font -->
+  <link href="https://fonts.cdnfonts.com/css/broken-console" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/tutorial.css" />
+  <!-- Add audio element and sound system script -->
+  <audio id="bgMusic" src="/js/2212_ui_assets/sound/background_music.mp3"></audio>
+  <script src="/js/sound/soundSystem-1.js"></script>
+</head>
+<body>
+  <div class="main-screen">
+    <!-- Title Container (for "Sesame PETS" and decorative symbols) -->
+    <div class="title-container">
+      <h1 class="game-title">SESAME PETS</h1>
+      <!-- Decorative symbols below the title -->
+      <div class="decorative-symbols">✧✧✧✧✧</div>
+      <!-- Start Button -->
+      <button class="start-btn">START</button>
+    </div>
+
+    <!-- Top-right icons -->
+    <div class="top-icons">
+      <img src="/js/2212_ui_assets/settings/settings.png" alt="Settings" class="icon" id="settingsBtn" />
+      <!-- Only one sound icon here -->
+      <img src="/js/2212_ui_assets/settings/sound.png" alt="Sound" class="icon" id="soundBtn" />
+      <div class="icon-wrapper">
+        <img src="/js/2212_ui_assets/settings/help.png" alt="Tutorial" class="icon" id="tutorialBtn" />
+      </div>
+    </div>
+
+    <!-- Sound Menu (hidden by default) -->
+    <div id="soundMenu" class="sound-menu">
+      <div class="sound-controls">
+        <label>
+          <input type="checkbox" id="muteToggle" /> Mute
+        </label>
+        <div class="volume-control">
+          <label for="volumeRange">Volume:</label>
+          <input type="range" id="volumeRange" min="0" max="1" step="0.1" value="0.5" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tutorial Modal -->
+  <div id="tutorialModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeTutorialModal">&times;</span>
+      <h2>How to Play</h2>
+      <div class="tutorial-content">
+        <div class="tutorial-section">
+          <h3>Getting Started</h3>
+          <p>Welcome to Sesame Pets! Here's how to play:</p>
+          <ol>
+            <li>Click the START button to begin your adventure</li>
+            <li>Choose your pet from the selection screen</li>
+            <li>Take care of your pet by feeding, playing, and keeping it happy</li>
+          </ol>
+        </div>
+        <div class="tutorial-section">
+          <h3>Controls</h3>
+          <ul>
+            <li>Use the settings icon to access parental controls</li>
+            <li>Use the sound icon to adjust volume</li>
+            <li>Use the help icon to view this tutorial again</li>
+          </ul>
+        </div>
+        <div class="tutorial-section">
+          <h3>Tips</h3>
+          <ul>
+            <li>Check on your pet regularly to keep it healthy</li>
+            <li>Make sure to feed your pet when it's hungry</li>
+            <li>Play with your pet to keep it entertained</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Parental Controls Menu -->
+  <div id="parentalControlsMenu" class="parental-controls-menu">
+    <div class="parental-controls-content">
+      <div class="control-option">
+        <label>
+          <input type="checkbox" id="enableParentalControls">
+          Enable Parental Controls
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Password Modal -->
+  <div id="passwordModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Enter Password</h3>
+      <input type="password" id="parentalPassword" placeholder="Password">
+      <div id="passwordError" class="error-message"></div>
+      <button id="submitPassword">Submit</button>
+    </div>
+  </div>
+
+  <!-- Parental Controls Options Modal -->
+  <div id="parentalOptionsModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Parental Controls</h2>
+      <button id="revivePetBtn" class="control-btn">Revive Pet</button>
+      <button id="setPlaytimeBtn" class="control-btn">Set Screen Time</button>
+      <button id="viewPetStatsBtn" class="control-btn">View Player Statistics</button>
+    </div>
+  </div>
+
+  <!-- Revive Pet Modal -->
+  <div id="revivePetModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Revive Pet</h2>
+      <div class="pet-selection">
+        <select id="petSelect" class="pet-select">
+          <option value="" disabled selected>Select a pet to revive</option>
+          <option value="Cookie Monster">Cookie Monster</option>
+          <option value="Oscar the Grouch">Oscar the Grouch</option>
+          <option value="Count von Count">Count von Count</option>
+        </select>
+      </div>
+      <button id="revivePetSubmit" class="control-btn">Revive</button>
+    </div>
+  </div>
+
+  <!-- Set Screen Time Modal -->
+  <div id="playtimeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Set Screen Time</h3>
+      <div class="time-inputs">
+        <div>
+          <label>Start Time:</label>
+          <div class="time-select">
+            <select id="startHour">
+              <option value="">Hour</option>
+              <option value="00">12 AM</option>
+              <option value="01">1 AM</option>
+              <option value="02">2 AM</option>
+              <option value="03">3 AM</option>
+              <option value="04">4 AM</option>
+              <option value="05">5 AM</option>
+              <option value="06">6 AM</option>
+              <option value="07">7 AM</option>
+              <option value="08">8 AM</option>
+              <option value="09">9 AM</option>
+              <option value="10">10 AM</option>
+              <option value="11">11 AM</option>
+              <option value="12">12 PM</option>
+              <option value="13">1 PM</option>
+              <option value="14">2 PM</option>
+              <option value="15">3 PM</option>
+              <option value="16">4 PM</option>
+              <option value="17">5 PM</option>
+              <option value="18">6 PM</option>
+              <option value="19">7 PM</option>
+              <option value="20">8 PM</option>
+              <option value="21">9 PM</option>
+              <option value="22">10 PM</option>
+              <option value="23">11 PM</option>
+            </select>
+            <select id="startMinute">
+              <option value="">Minute</option>
+              <option value="00">00</option>
+              <option value="15">15</option>
+              <option value="30">30</option>
+              <option value="45">45</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label>End Time:</label>
+          <div class="time-select">
+            <select id="endHour">
+              <option value="">Hour</option>
+              <option value="00">12 AM</option>
+              <option value="01">1 AM</option>
+              <option value="02">2 AM</option>
+              <option value="03">3 AM</option>
+              <option value="04">4 AM</option>
+              <option value="05">5 AM</option>
+              <option value="06">6 AM</option>
+              <option value="07">7 AM</option>
+              <option value="08">8 AM</option>
+              <option value="09">9 AM</option>
+              <option value="10">10 AM</option>
+              <option value="11">11 AM</option>
+              <option value="12">12 PM</option>
+              <option value="13">1 PM</option>
+              <option value="14">2 PM</option>
+              <option value="15">3 PM</option>
+              <option value="16">4 PM</option>
+              <option value="17">5 PM</option>
+              <option value="18">6 PM</option>
+              <option value="19">7 PM</option>
+              <option value="20">8 PM</option>
+              <option value="21">9 PM</option>
+              <option value="22">10 PM</option>
+              <option value="23">11 PM</option>
+            </select>
+            <select id="endMinute">
+              <option value="">Minute</option>
+              <option value="00">00</option>
+              <option value="15">15</option>
+              <option value="30">30</option>
+              <option value="45">45</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <button id="savePlaytime" class="control-btn">Save</button>
+    </div>
+  </div>
+
+  <!-- Screen Time Success Modal -->
+  <div id="screenTimeSuccessModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Success!</h2>
+      <div id="screenTimeMessage" class="success-message">Screen time has been set!</div>
+      <button id="screenTimeOkBtn" class="control-btn">OK</button>
+    </div>
+  </div>
+
+  <!-- View Playtime Modal -->
+  <div id="viewPlaytimeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Playtime Statistics</h3>
+      <div id="playtimeStats"></div>
+    </div>
+  </div>
+
+  <!-- Pet Statistics Modal -->
+  <div id="playerStatsModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Player Statistics</h2>
+      <div id="playerStats"></div>
+    </div>
+  </div>
+
+  <!-- Revival Success Modal -->
+  <div id="revivalSuccessModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Success!</h2>
+      <div id="revivalMessage" class="success-message"></div>
+      <button id="revivalOkBtn" class="control-btn">OK</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="/js/pages/tutorial/tutorial.js"></script>
+  <script src="/js/parental_controls/parental.js"></script>
+  <script src="/js/main.js"></script>
+  <script>
+    document.getElementById('startButton').addEventListener('click', function() {
+      window.location.href = '/select_slot.html';
+    });
+    
+    document.getElementById('parentalButton').addEventListener('click', function() {
+      window.location.href = '/parental.html';
+    });
+  </script>
+</body>
+</html>

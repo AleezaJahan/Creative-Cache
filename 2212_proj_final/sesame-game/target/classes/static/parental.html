@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Parental Controls</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+  <script defer src="/js/parental.js"></script>
+</head>
+<body class="main-screen">
+  <div class="title-container">
+    <h1 class="game-title">Parental Controls</h1>
+    <div id="loginSection">
+      <input type="password" id="parentPassword" placeholder="Enter Password" />
+      <button onclick="checkPassword()">Enter</button>
+      <p id="errorMessage" style="color: red; display: none;">Incorrect password!</p>
+    </div>
+
+    <div id="menuSection" style="display: none;">
+      <button onclick="showSection('setPlaytime')">Set Allowed Playtime</button>
+      <button onclick="showSection('viewPlaytime')">View Playtime</button>
+      <button onclick="showSection('revivePet')">Revive Pet</button>
+      <button onclick="goToMainMenu()">Back to Main Menu</button>
+    </div>
+
+    <div id="setPlaytime" class="menuSubSection" style="display: none;">
+      <p>Set Start and End Time</p>
+      <input type="time" id="startTime" />
+      <input type="time" id="endTime" />
+      <button onclick="savePlaytime()">Confirm</button>
+      <button onclick="returnToMenu()">Back</button>
+    </div>
+
+    <div id="viewPlaytime" class="menuSubSection" style="display: none;">
+      <p>Total Playtime: <span id="totalPlaytime">00:00</span></p>
+      <p>Average Playtime: <span id="avgPlaytime">00:00</span></p>
+      <button onclick="wipePlaytime()">Wipe Playtime</button>
+      <button onclick="returnToMenu()">Back</button>
+    </div>
+
+    <div id="revivePet" class="menuSubSection" style="display: none;">
+      <p>Revive dead pets from the list:</p>
+      <select id="deadPetList"></select>
+      <button onclick="reviveSelectedPet()">Revive</button>
+      <button onclick="returnToMenu()">Back</button>
+    </div>
+  </div>
+</body>
+</html>

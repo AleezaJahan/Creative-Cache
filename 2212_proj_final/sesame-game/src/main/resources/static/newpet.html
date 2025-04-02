@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Pet</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .pet-selection {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+        .pet-option {
+            cursor: pointer;
+            padding: 10px;
+            border: 2px solid transparent;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        .pet-option:hover {
+            border-color: #ffcc00;
+            transform: scale(1.05);
+        }
+        .pet-option img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+        .name-input {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .name-input input {
+            padding: 8px;
+            font-size: 16px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-screen">
+        <div class="title-container">
+            <h1 class="game-title">SELECT YOUR PET</h1>
+        </div>
+        
+        <div class="name-input">
+            <label for="petName">Pet Name:</label>
+            <input type="text" id="petName" placeholder="Enter pet name">
+        </div>
+        
+        <div class="pet-selection">
+            <div class="pet-option" id="cmBtn">
+                <img src="/assets/2212_ui_assets/buttons/new_cm.png" alt="Cookie Monster">
+                <p>Cookie Monster</p>
+            </div>
+            <div class="pet-option" id="otgBtn">
+                <img src="/assets/2212_ui_assets/buttons/new_otg.png" alt="Oscar">
+                <p>Oscar the Grouch</p>
+            </div>
+            <div class="pet-option" id="cvcBtn">
+                <img src="/assets/2212_ui_assets/buttons/new_cvc.png" alt="Count">
+                <p>Count von Count</p>
+            </div>
+        </div>
+        
+        <button class="exit-btn" id="exitBtn">Back</button>
+    </div>
+    
+    <script type="module" src="/js/newpet.js"></script>
+</body>
+</html>

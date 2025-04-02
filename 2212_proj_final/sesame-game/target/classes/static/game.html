@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Game</title>
+    <link rel="stylesheet" href="/css/petsprites.css">
+    <link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+    <div class="main-screen">
+        <div class="top-icons">
+            <button class="back-btn" id="backBtn" data-back-to-pet></button>
+        </div>
+
+        <div class="stats-container">
+            <h2 class="stats-title">Pet Stats</h2>
+            <div class="stat">
+                <span>Fullness:</span>
+                <span id="fullness">100%</span>
+            </div>
+            <div class="stat">
+                <span>Happiness:</span>
+                <span id="happiness">100%</span>
+            </div>
+            <div class="stat">
+                <span>Energy:</span>
+                <span id="energy">100%</span>
+            </div>
+            <div class="stat">
+                <span>Health:</span>
+                <span id="health">100%</span>
+            </div>
+        </div>
+
+        <div class="sprite-container">
+            <div class="pet-sprite-container">
+                <div class="pet-sprite" id="sprite"></div>
+            </div>
+            <div class="feed-sprite-container">
+                <div class="feed-sprite" id="feedsprite"></div>
+            </div>
+            <div class="gift-sprite-container">
+                <div class="gift-sprite" id="giftsprite"></div>
+            </div>
+        </div>
+
+        <div class="interaction-buttons">
+            <button id="feedBtn" class="interaction-btn"></button>
+            <button id="giftBtn" class="interaction-btn"></button>
+            <button id="playBtn" class="interaction-btn"></button>
+        </div>
+
+        <button id="saveQuitBtn" class="save-quit-btn"></button>
+
+        <!-- Food Inventory Panel -->
+        <div class="inventory-panel" id="inventoryPanel">
+            <h3>Select Food</h3>
+            <!-- Cookie Monster Food -->
+            <div class="food-options cm-food">
+                <button class="food-btn" data-food="cookie">
+                    <img src="../js/2212_ui_assets/food/cm_cookie.png" alt="Cookie">
+                </button>
+                <button class="food-btn" data-food="dark">
+                    <img src="../js/2212_ui_assets/food/cm_dark_cookie.png" alt="Dark Cookie">
+                </button>
+                <button class="food-btn" data-food="oreo">
+                    <img src="../js/2212_ui_assets/food/cm_oreo.png" alt="Oreo">
+                </button>
+            </div>
+            <!-- Oscar Food -->
+            <div class="food-options otg-food">
+                <button class="food-btn" data-food="banana">
+                    <img src="../js/2212_ui_assets/food/otg_banana.png" alt="Banana">
+                </button>
+                <button class="food-btn" data-food="bread">
+                    <img src="../js/2212_ui_assets/food/otg_bread.png" alt="Bread">
+                </button>
+                <button class="food-btn" data-food="can">
+                    <img src="../js/2212_ui_assets/food/otg_can.png" alt="Can">
+                </button>
+            </div>
+            <!-- Count Food -->
+            <div class="food-options cvc-food">
+                <button class="food-btn" data-food="juice">
+                    <img src="../js/2212_ui_assets/food/cvc_juice.png" alt="Juice">
+                </button>
+                <button class="food-btn" data-food="meat">
+                    <img src="../js/2212_ui_assets/food/cvc_meat.png" alt="Meat">
+                </button>
+                <button class="food-btn" data-food="soup">
+                    <img src="../js/2212_ui_assets/food/cvc_soup.png" alt="Soup">
+                </button>
+            </div>
+        </div>
+
+        <!-- Gift Inventory Panel -->
+        <div class="inventory-panel" id="giftPanel">
+            <h3>Select Gift</h3>
+            <!-- Cookie Monster Gifts -->
+            <div class="gift-options cm-gifts">
+                <button class="gift-btn" data-gift="jar">
+                    <img src="../js/2212_ui_assets/gifts/cm_cookie_jar.png" alt="Cookie Jar">
+                </button>
+                <button class="gift-btn" data-gift="tray">
+                    <img src="../js/2212_ui_assets/gifts/cm_cookie_tray.png" alt="Cookie Tray">
+                </button>
+                <button class="gift-btn" data-gift="chips">
+                    <img src="../js/2212_ui_assets/gifts/cm_chocolatechips.png" alt="Chocolate Chips">
+                </button>
+            </div>
+            <!-- Oscar Gifts -->
+            <div class="gift-options otg-gifts">
+                <button class="gift-btn" data-gift="greenbin">
+                    <img src="../2212_ui_assets/gifts/otg_greenbin.png" alt="Green Bin">
+                </button>
+                <button class="gift-btn" data-gift="pile">
+                    <img src="../2212_ui_assets/gifts/otg_pile.png" alt="Trash Pile">
+                </button>
+                <button class="gift-btn" data-gift="trashcan">
+                    <img src="../2212_ui_assets/gifts/otg_trashcan.png" alt="Trash Can">
+                </button>
+            </div>
+            <!-- Count Gifts -->
+            <div class="gift-options cvc-gifts">
+                <button class="gift-btn" data-gift="batman">
+                    <img src="../2212_ui_assets/gifts/cvc_bat.png" alt="Bat">
+                </button>
+                <button class="gift-btn" data-gift="coffin">
+                    <img src="../2212_ui_assets/gifts/cvc_coffin.png" alt="Coffin">
+                </button>
+                <button class="gift-btn" data-gift="gravestone">
+                    <img src="../2212_ui_assets/gifts/cvc_gravestone.png" alt="Gravestone">
+                </button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="game.js"></script>
+</body>
+</html>

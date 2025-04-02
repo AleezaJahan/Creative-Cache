@@ -1,0 +1,250 @@
+/* Reset and base font */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Broken Console', sans-serif;
+}
+
+.main-screen {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('../2212_ui_assets/background/bg_dark.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Title Container for "SAVED PETS"*/
+.title-container {
+    margin-top: 100px;
+    text-align: center;
+    color: #fff;
+}
+
+.game-title {
+    font-size: 50px;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(216, 255, 99, 0.5);
+}
+
+/* Pets Container */
+.pets-container {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Pet Button */
+.pet-btn {
+    width: 215px;
+    height: 350px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s ease;
+    position: absolute;
+    background: url('../2212_ui_assets/buttons/newpet.png') no-repeat center;
+    background-size: contain;
+    background-position: center;
+    color: white;
+}
+
+/* Position each pet button */
+#slot1 {
+    left: 25%;
+    transform: translateX(-50%);
+    transition: transform 0.3s ease;
+}
+
+#slot2 {
+    left: 50%;
+    transform: translateX(-50%);
+    transition: transform 0.3s ease;
+}
+
+#slot3 {
+    left: 75%;
+    transform: translateX(-50%);
+    transition: transform 0.3s ease;
+}
+
+/* Base hover effect for all buttons */
+#slot1:hover {
+    transform: translateX(-50%) scale(1.1) translateY(-10px);
+}
+
+#slot2:hover {
+    transform: translateX(-50%) scale(1.1) translateY(-10px);
+}
+
+#slot3:hover {
+    transform: translateX(-50%) scale(1.1) translateY(-10px);
+}
+
+/* Active state for all buttons */
+#slot1:active {
+    transform: translateX(-50%) scale(0.95);
+}
+
+#slot2:active {
+    transform: translateX(-50%) scale(0.95);
+}
+
+#slot3:active {
+    transform: translateX(-50%) scale(0.95);
+}
+
+/* Remove the general hover/active that was being overridden */
+.pet-btn:hover {
+    /* hover effect now handled by individual slot IDs */
+}
+
+.pet-btn:active {
+    /* active effect now handled by individual slot IDs */
+}
+
+/* Default states for saved slots based on pet type */
+.pet-btn[data-type="cm"] {
+    background-image: url('../2212_ui_assets/buttons/new_cm.png');
+    width: 215px;
+    height: 350px;
+    object-fit: contain;
+    background-size: 100% 100%;
+}
+
+.pet-btn[data-type="otg"] {
+    background-image: url('../2212_ui_assets/buttons/new_otg.png');
+    width: 215px;
+    height: 350px;
+    object-fit: contain;
+    background-size: 100% 100%;
+}
+
+.pet-btn[data-type="cvc"] {
+    background-image: url('../2212_ui_assets/buttons/new_cvc.png');
+    width: 215px;
+    height: 350px;
+    object-fit: contain;
+    background-size: 100% 100%;
+}
+
+/* Hover states for different button types */
+.pet-btn[data-empty="true"]:hover {
+    background-image: url('../2212_ui_assets/buttons/newpet_hover.png');
+}
+
+.pet-btn[data-type="cm"]:hover {
+    background-image: url('../2212_ui_assets/buttons/new_cm_hover.png');
+}
+
+.pet-btn[data-type="otg"]:hover {
+    background-image: url('../2212_ui_assets/buttons/new_otg_hover.png');
+}
+
+.pet-btn[data-type="cvc"]:hover {
+    background-image: url('../2212_ui_assets/buttons/new_cvc_hover.png');
+}
+
+/* Exit button styling */
+.exit-btn {
+    margin-bottom: 50px;
+    width: 200px;
+    height: 60px;
+    border: none;
+    background: url('../2212_ui_assets/buttons/exit.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease;
+}
+
+/* Hover effect for Exit button */
+.exit-btn:hover {
+    background-image: url('../2212_ui_assets/buttons/exit_down.png');
+    transform: scale(1.1);
+}
+
+.exit-btn:active {
+    transform: scale(0.95);
+}
+
+/* Top icons in the top right corner */
+.top-icons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Icon styling */
+.icon {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* Settings menu styling */
+.settings-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Clear button styling */
+.clear-btn {
+    margin-bottom: 20px;
+    width: 200px;
+    height: 60px;
+    border: none;
+    background: url('../2212_ui_assets/buttons/clear.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease;
+}
+
+.clear-btn:hover {
+    background-image: url('../2212_ui_assets/buttons/clear_down.png');
+    transform: scale(1.1);
+}
+
+.clear-btn:active {
+    transform: scale(0.95);
+}
+
+/* Pet name display */
+.pet-name-display {
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    padding: 8px 16px;
+    border-radius: 8px;
+    color: #fff;
+    font-family: 'Broken Console', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    min-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,474 @@
+/* Import pet sprites */
+@import 'petsprites.css';
+
+/* Reset and base font */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Broken Console', sans-serif;
+}
+  
+.main-screen {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('../2212_ui_assets/background/bg_game.png') no-repeat center center;
+    background-size: cover;
+}
+  
+.game-title {
+    font-size: 50px;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(216, 255, 99, 0.5);
+}
+  
+/* Exit button styling */
+.exit-btn {
+    position: relative;
+    margin-top: 450px;
+    display: inline-block;
+    width: 200px;
+    height: 60px;
+    border: none;
+    background: url('../2212_ui_assets/buttons/exit.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+  
+/* Hover effect for Exit button */
+.exit-btn:hover {
+    background-image: url('../2212_ui_assets/buttons/exit_down.png');
+}
+  
+/* Pet button styling */
+.pet-btn {
+    margin-top: 200px;
+    margin-inline-start: 21%;
+    margin-right: -15%;
+    position: relative;
+    display: inline-block;
+    width: 350px;
+    height: 350px;
+    border: none;
+    background: url('/../../2212_ui_assets/buttons/newpet.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+}
+
+/* Hover effect for Pet button */
+.pet-btn:hover {
+    background-image: url('/../../2212_ui_assets/buttons/newpet_hover.png');
+}
+
+/* Cookie Monster Pet button styling */
+.cookiemonster-btn {
+    margin-top: 200px;
+    margin-inline-start: 21%;
+    margin-right: -15%;
+    position: relative;
+    display: inline-block;
+    width: 350px;
+    height: 350px;
+    border: none;
+    background: url('/../../2212_ui_assets/buttons/new_cm.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+}
+
+/* Hover effect for Pet button */
+.cookiemonster-btn:hover {
+    background-image: url('/../../2212_ui_assets/buttons/new_cm_hover.png');
+}
+
+/* Sprite Container */
+.sprite-container {
+    position: absolute;
+    top: calc(50% - 50px);
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Pet Sprite Container */
+.pet-sprite-container {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.pet-sprite {
+    width: 300px;
+    height: 300px;
+    background-size: 900px 300px;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    animation: spriteAnimation 3s steps(3) infinite;
+    transform: scale(1.2);
+}
+
+.pet-sprite.hidden {
+    display: none;
+}
+
+.pet-sprite.paused {
+    animation-play-state: paused;
+}
+
+/* Feed Sprite Container */
+.feed-sprite-container {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.feed-sprite {
+    width: 300px;
+    height: 300px;
+    background-size: 900px 300px;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    display: none;
+    transform: scale(1.2);
+}
+
+.feed-sprite.active {
+    display: block;
+    animation: spriteAnimation 1s steps(3) forwards;
+}
+
+/* .feed-sprite.cookie {
+    background-image: url('../2212_ui_assets/sprites/cm/cm_feed_cookie.png');
+    animation: spriteAnimation 1s steps(3) forwards;
+}
+
+.feed-sprite.dark {
+    background-image: url('../2212_ui_assets/sprites/cm/cm_feed_dark.png');
+    animation: spriteAnimation 1s steps(3) forwards;
+}
+
+.feed-sprite.oreo {
+    background-image: url('../2212_ui_assets/sprites/cm/cm_feed_oreo.png');
+    animation: spriteAnimation 1s steps(3) forwards;
+} */
+
+/* ------------------------------------------------------------ */
+
+/* Gift Sprite Container */
+.gift-sprite-container {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.gift-sprite {
+    width: 300px;
+    height: 300px;
+    background-size: 900px 300px;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    display: none;
+    transform: scale(1.2);
+}
+
+.gift-sprite.active {
+    display: block;
+    animation: spriteAnimation 1s steps(3) forwards;
+}
+
+/* ------------------------------------------------------------ */
+
+@keyframes spriteAnimation {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: -900px 0; /* Move to the end of the sprite sheet */
+    }
+}
+
+/* Add styling for when pet is sleeping */
+.pet-sprite.sleeping {
+    opacity: 0.7;
+    transform: scale(0.9);
+}
+
+/* Add styling for when pet is unresponsive */
+.pet-sprite.unresponsive {
+    filter: grayscale(100%);
+}
+
+/* Add styling for when pet is dead */
+.pet-sprite.dead {
+    filter: grayscale(100%) brightness(50%);
+    transform: rotate(90deg);
+}
+
+/* Inventory Panel */
+.inventory-panel {
+    display: none;
+    position: absolute;
+    bottom: 300px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    z-index: 1000;
+}
+
+.inventory-panel.active {
+    display: block;
+}
+
+.inventory-panel h3 {
+    margin: 0 0 15px 0;
+    color: #ffd700;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.food-options, .gift-options {
+    display: none; /* Hide all by default */
+}
+
+/* Show Cookie Monster options when cm type is active */
+body[data-pet-type="cm"] .cm-food,
+body[data-pet-type="cm"] .cm-gifts {
+    display: flex;
+}
+
+/* Show Oscar options when otg type is active */
+body[data-pet-type="otg"] .otg-food,
+body[data-pet-type="otg"] .otg-gifts {
+    display: flex;
+}
+
+/* Show Count options when cvc type is active */
+body[data-pet-type="cvc"] .cvc-food,
+body[data-pet-type="cvc"] .cvc-gifts {
+    display: flex;
+}
+
+.food-btn, .gift-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.2s ease;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.food-btn:hover, .gift-btn:hover {
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.food-btn img, .gift-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.food-btn:active, .gift-btn:active {
+    transform: scale(0.95);
+}
+
+/* Top icons in the top right corner */
+.top-icons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+}
+  
+/* Icon styling */
+.icon {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+  
+/* Settings menu styling */
+.settings-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 8px;
+}
+  
+/* Stats Container */
+.stats-container {
+    position: absolute;
+    top: 80px;
+    left: 120px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 24px;
+    border-radius: 12px;
+    color: white;
+}
+  
+.stats-title {
+    font-size: 28px;
+    margin: 0 0 16px 0;
+    text-align: center;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+  
+.stat {
+    margin: 12px 0;
+    font-size: 22px;
+    display: flex;
+    justify-content: space-between;
+    width: 240px;
+    position: relative;
+}
+  
+.stat span {
+    transition: color 0.3s ease;
+}
+  
+.stat.decrease {
+    animation: decreasePulse 0.5s ease;
+}
+  
+@keyframes decreasePulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); color: #ff4444; }
+    100% { transform: scale(1); }
+}
+  
+/* Interaction Buttons */
+.interaction-buttons {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 40px;
+}
+  
+.interaction-btn {
+    width: 200px;
+    height: 200px;
+    border: none;
+    background: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    padding: 0;
+    margin: 0 10px;
+}
+  
+#feedBtn {
+    background-image: url('../2212_ui_assets/buttons/feed.png');
+}
+  
+#feedBtn:hover {
+    background-image: url('../2212_ui_assets/buttons/feed_down.png');
+}
+  
+#giftBtn {
+    background-image: url('../2212_ui_assets/buttons/gift.png');
+}
+  
+#giftBtn:hover {
+    background-image: url('../2212_ui_assets/buttons/gift_down.png');
+}
+  
+#playBtn {
+    background-image: url('../2212_ui_assets/buttons/play.png');
+}
+  
+#playBtn:hover {
+    background-image: url('../2212_ui_assets/buttons/play_down.png');
+}
+  
+.interaction-btn:hover {
+    transform: scale(1.1);
+}
+  
+.interaction-btn:active {
+    transform: scale(0.95);
+}
+  
+.pet-sprite.cm {
+    background-image: url('../2212_ui_assets/sprites/cm/cm_default.png');
+    animation: spriteAnimation 3s steps(3) infinite;
+}
+  
+.pet-sprite.cvc {
+    background-image: url('../2212_ui_assets/sprites/cvc/cvc_default.png');
+    animation: spriteAnimation 3s steps(3) infinite;
+}
+
+.pet-sprite.otg {
+    background-image: url('../2212_ui_assets/sprites/otg/otg_default.png');
+    animation: spriteAnimation 3s steps(3) infinite;
+}
+  
+/* Save & Quit button styling */
+.save-quit-btn {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 60px;
+    border: none;
+    background: url('../2212_ui_assets/buttons/save.png') no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    color: white;
+    font-family: 'Broken Console', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease;
+}
+
+.save-quit-btn:hover {
+    background-image: url('../2212_ui_assets/buttons/save_down.png');
+    transform: translateX(-50%) scale(1.1);
+}
+
+.save-quit-btn:active {
+    transform: translateX(-50%) scale(0.95);
+}
