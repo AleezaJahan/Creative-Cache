@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI CX Optimization Report – Wealthsimple AI Experience Intern</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">AI CX Report</div>
+            <ul class="nav-menu">
+                <li><a href="#overview" class="nav-link">Overview</a></li>
+                <li><a href="#wealthsimple-cx-ai" class="nav-link">Context</a></li>
+                <li><a href="#experiments" class="nav-link">Experiments</a></li>
+                <li><a href="#patterns" class="nav-link">Patterns</a></li>
+                <li><a href="#first-60" class="nav-link">60-Day Plan</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero / Overview Section -->
+    <section id="overview" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="eyebrow">AI CX Optimization Report – Wealthsimple AI Experience Intern</div>
+                    <h1 class="hero-title">AI CX Optimization Report</h1>
+                    <p class="hero-subtitle">Hey, I'm Aleeza. I like working where AI, product, and operations intersect.</p>
+
+                    <div class="experience-brief">
+                        <p class="experience-item"><strong>Right now – AI @ World Vision</strong><br>
+                        Building an agent orchestration platform that turns prompt packs into coordinated agents.</p>
+
+                        <p class="experience-item"><strong>Before that – SWE @ Hachi AI</strong><br>
+                        COBOL→Java modernization agents and financial data extraction pipelines.</p>
+
+                        <p class="experience-item"><strong>Good News Ventures – Product role</strong><br>
+                        AI founder assessment tool that cut deal review time by ~50%.</p>
+
+                        <p class="experience-item"><strong>Earlier – Research @ Harvard Innovation Labs</strong><br>
+                        Conversational memory-tracking wearable and cognitive dashboard.</p>
+                    </div>
+
+                    <div class="hero-callout">
+                        <p>This is my pitch, but I'm using <strong>your language</strong>—structured like a CX optimization report: <em>current state assessment</em> → <em>evidence I can do this</em> → <em>action plan</em>.</p>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#experiments" class="btn btn-primary">See the experiments</a>
+                        <a href="#first-60" class="btn btn-secondary">Skip to my 60-day plan</a>
+                    </div>
+
+                    <div class="meta-strip">
+                        <span class="pill">Focus: Conversational AI & CX Ops</span>
+                        <span class="pill">Location: Toronto / Remote</span>
+                        <span class="pill">Term: Winter 2026</span>
+                        <span class="pill">Built for: Wealthsimple AI Experience Intern</span>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="hero-image-container">
+                        <img src="aleeza.png" alt="Aleeza Jahan" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Context Section -->
+    <section id="wealthsimple-cx-ai" class="section">
+        <div class="container">
+            <div class="section-content">
+                <div class="section-left">
+                    <h2 class="section-title">How I Picture Wealthsimple's CX AI World</h2>
+                    <p class="section-subtitle">I don't see your internal setup, so this is my outside view.</p>
+
+                    <div class="content-block">
+                        <p style="line-height: 1.8; margin-bottom: 1.5rem;">When someone is stressed about their money and opens the app for help, I'm guessing it looks roughly like:</p>
+                        <p style="line-height: 1.8; margin-bottom: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--sage);">Client → AI layer (chatbot, maybe voice) →<br>
+                        • either gets a clear answer<br>
+                        • or gets handed off to an agent in Zendesk / Five9 with some context attached</p>
+                    </div>
+
+                    <div class="content-block">
+                        <h3>What I think good would look like</h3>
+                        <ul class="bullet-list">
+                            <li>The bot clears out the obvious questions so agents don't spend their day on password-level tickets.</li>
+                            <li>When an agent joins, they don't have to restart the conversation from scratch.</li>
+                            <li>For anything involving money, people don't walk away thinking, "I hope that was right?"</li>
+                            <li>You can see in the data when a flow is breaking, instead of only hearing about it through complaints.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="section-right">
+                    <div class="diagram">
+                        <div class="diagram-node">Client</div>
+                        <div class="diagram-arrow">↓</div>
+                        <div class="diagram-node highlight">AI Layer<br><small>(Chatbot & Voice)</small></div>
+                        <div class="diagram-split">
+                            <div class="diagram-branch">
+                                <div class="diagram-arrow">↙</div>
+                                <div class="diagram-node">Self-Serve</div>
+                            </div>
+                            <div class="diagram-branch">
+                                <div class="diagram-arrow">↘</div>
+                                <div class="diagram-node">Escalate to Agent</div>
+                            </div>
+                        </div>
+                        <div class="diagram-arrow">↓</div>
+                        <div class="diagram-node">Resolution</div>
+                    </div>
+
+                    <div class="content-block" style="margin-top: 56px;">
+                        <h3>Things I'd expect you can't ignore</h3>
+                        <ul class="bullet-list">
+                            <li>No made-up numbers, limits, or policy details, even if the wording sounds nice.</li>
+                            <li>Containment vs. trust is a real trade-off: if the bot isn't sure, it should escalate instead of guessing.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiment Log Overview -->
+    <section id="experiments" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title centered">Experiments I've Already Run</h2>
+            <p class="section-subtitle centered">None of these are support bots, but they're all the same shape: AI in a workflow where people actually have to trust it.</p>
+
+            <div class="experiment-grid">
+                <div class="experiment-card" onclick="scrollToSection('#exp-01')">
+                    <div class="experiment-number">Experiment 01</div>
+                    <h3>World Vision</h3>
+                    <p class="experiment-subtitle">Agent orchestration from prompt packs</p>
+                    <p class="experiment-description">Turning internal prompts into coordinated agents with clear roles and boundaries.</p>
+                    <div class="experiment-link">View experiment →</div>
+                </div>
+
+                <div class="experiment-card" onclick="scrollToSection('#exp-02')">
+                    <div class="experiment-number">Experiment 02</div>
+                    <h3>Hachi AI (Financial)</h3>
+                    <p class="experiment-subtitle">LLM pipeline for credit card / product data</p>
+                    <p class="experiment-description">Building a scraping pipeline with parsing and validation for financial product data.</p>
+                    <div class="experiment-link">View experiment →</div>
+                </div>
+
+                <div class="experiment-card" onclick="scrollToSection('#exp-03')">
+                    <div class="experiment-number">Experiment 03</div>
+                    <h3>Good News Ventures</h3>
+                    <p class="experiment-subtitle">Founder assessment tool + dashboard</p>
+                    <p class="experiment-description">AI tool that sped up deal review by automating initial founder screening.</p>
+                    <div class="experiment-link">View experiment →</div>
+                </div>
+
+                <div class="experiment-card" onclick="scrollToSection('#exp-04')">
+                    <div class="experiment-number">Experiment 04</div>
+                    <h3>Memorable</h3>
+                    <p class="experiment-subtitle">Conversational memory assistant</p>
+                    <p class="experiment-description">Wearable + interface for memory recall with simple tracking dashboard.</p>
+                    <div class="experiment-link">View experiment →</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiment 01 -->
+    <section id="exp-01" class="section experiment-detail">
+        <div class="container">
+            <div class="experiment-header">
+                <div class="experiment-tag">Experiment 01 · World Vision – Agent Orchestration</div>
+                <h2>Agent Orchestration from Prompt Packs</h2>
+            </div>
+
+            <div class="experiment-content">
+                <div class="experiment-section">
+                    <h3>What they had and what was missing</h3>
+                    <p>World Vision had a bunch of prompt packs people were already using for research and analysis. What they didn't have was a proper system around it: several agents with clear roles, a planner to coordinate them, and a way to stop them from over-stepping.</p>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Took the prompt packs and turned them into separate agents with specific jobs instead of one mega-prompt.</li>
+                        <li>Built a planner that figures out what the user is actually asking for, picks which agent to call at each step, and asks for clarification when things are too vague instead of just hallucinating.</li>
+                        <li>Tightened each agent's prompt so it knows its inputs, expected output format, and when to hand control back if it can't do something.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section highlight">
+                    <h3>Why this is relevant to CX AI</h3>
+                    <p>Support flows have the same issue: one bot shouldn't try to handle everything. You want a planner that can say "this is a tax-slip problem" or "this is a funding delay" and route it to the right logic or tool, instead of stacking more instructions onto a single prompt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiment 02 -->
+    <section id="exp-02" class="section experiment-detail bg-light">
+        <div class="container">
+            <div class="experiment-header">
+                <div class="experiment-tag">Experiment 02 · Hachi AI – Structured Financial Data</div>
+                <h2>LLM Pipeline for Credit Card & Product Data</h2>
+            </div>
+
+            <div class="experiment-content">
+                <div class="experiment-section">
+                    <h3>Context</h3>
+                    <p>We needed structured data (rates, fees, perks, eligibility, etc.) from credit card and other product pages for competitive analysis. The pages were dynamic and messy, so we couldn't just scrape a couple of CSS selectors and call it a day.</p>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>How I built it</h3>
+                    <ul>
+                        <li>Scrapy + Playwright pipeline to render and pull down the full page.</li>
+                        <li>LLM prompts to convert each page into strict JSON (interest rates, annual fees, rewards, intro offers).</li>
+                        <li>Used deterministic HTML parsing wherever possible, only asking the model to fill in what we couldn't parse ourselves.</li>
+                        <li>Built a validation step that compared output to ground-truth data for known cards and flagged anything suspicious.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>How I checked myself</h3>
+                    <ul>
+                        <li>Counted how many products were fully correct vs partly wrong.</li>
+                        <li>Broke down errors into "missing field" vs "invented value."</li>
+                        <li>Used that breakdown to change the prompts and parsing rules deliberately instead of randomly nudging wording.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section highlight">
+                    <h3>Why this maps to CX</h3>
+                    <p>If a support bot gives a wrong answer about someone's account or limits, that's worse than no answer. Same principles for CX:</p>
+                    <ul>
+                        <li>add structure and validation around anything important</li>
+                        <li>lean on deterministic parsing or APIs where you can</li>
+                        <li>be explicit about which parts the model is allowed to guess, and which parts it isn't</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiment 03 -->
+    <section id="exp-03" class="section experiment-detail">
+        <div class="container">
+            <div class="experiment-header">
+                <div class="experiment-tag">Experiment 03 · Good News Ventures – AI in Dealflow</div>
+                <h2>AI Founder Assessment Tool + Dashboard</h2>
+            </div>
+
+            <div class="experiment-content">
+                <div class="experiment-section">
+                    <h3>Context</h3>
+                    <p>Partners were spending a lot of time skimming decks and founder updates just to decide who was worth a real conversation. The goal was to cut that time without turning the process into a black box.</p>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>What I made</h3>
+                    <ul>
+                        <li>An AI founder assessment tool that pulled out the core things partners cared about from decks and notes (team, traction, market, risks).</li>
+                        <li>A founder intelligence dashboard that scraped public sources like LinkedIn and YouTube and pulled out what mattered for 100+ founders.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>What changed</h3>
+                    <ul>
+                        <li>First-pass screening got roughly 2× faster.</li>
+                        <li>Partners could spend more time on "do we want to meet this team?" and less on copying numbers into a doc.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section highlight">
+                    <h3>Why this applies to CX</h3>
+                    <p>Every score or summary in that tool had to be traceable back to something: a quote, a link, a metric. Partners needed to see why the system thought what it thought and correct it when needed.</p>
+                    <p style="margin-top: 1rem;">Same thing in CX —</p>
+                    <ul>
+                        <li>AI should make human decisions easier, not replace them.</li>
+                        <li>Support staff should be able to see where an answer came from (policy docs, help center, previous tickets).</li>
+                        <li>It should be easy to override or escalate when something looks off.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiment 04 -->
+    <section id="exp-04" class="section experiment-detail bg-light">
+        <div class="container">
+            <div class="experiment-header">
+                <div class="experiment-tag">Experiment 04 · Memorable – Conversational Memory Assistant</div>
+                <h2>Conversational Memory Assistant & Tracking Dashboard</h2>
+            </div>
+
+            <div class="experiment-content">
+                <div class="experiment-section">
+                    <h3>Context</h3>
+                    <p>We wanted to test whether an AI system could help people recall specific moments and track simple patterns in their memory performance.</p>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>The system</h3>
+                    <ul>
+                        <li>Small wearable (ESP32 + camera/mic) to capture short snippets from a person's day.</li>
+                        <li>Conversational interface where they could ask about a past moment and get back relevant snippets.</li>
+                        <li>Dashboard showing results from basic memory assessments.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section">
+                    <h3>What mattered</h3>
+                    <ul>
+                        <li>Whether the responses actually matched what people were trying to get out of the system, not just whether the model "performed well" on paper.</li>
+                        <li>How we explained what the system could and couldn't do, so expectations were sane.</li>
+                        <li>How people felt after using it: calmer, more stressed, or neutral.</li>
+                    </ul>
+                </div>
+
+                <div class="experiment-section highlight">
+                    <h3>Relevance to CX</h3>
+                    <p>Money and memory are very different topics, but the emotional situation is similar: people show up worried and not sure who or what to trust.</p>
+                    <p style="margin-top: 1rem;">So:</p>
+                    <ul>
+                        <li>the system needs to be upfront about its limits</li>
+                        <li>it has to escalate cleanly when it's out of its depth</li>
+                        <li>it should never confidently "rewrite" reality when it's wrong</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patterns / Playbook -->
+    <section id="patterns" class="section">
+        <div class="container">
+            <h2 class="section-title centered">Habits I'd Bring to Your Team</h2>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>1. Make it inspectable</h3>
+                    <p>I don't trust AI systems that we can't see inside. I try to get at least basic logging, traces, or validation in place, even if it starts as a simple spreadsheet of failures we review together.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>2. Wrap the model</h3>
+                    <p>I assume the model will be wrong in ways that are annoying or dangerous. So I add structure around it: clear schemas, some pre-parsing of inputs, and simple sanity checks on the outputs before we treat them as truth.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>3. Think in steps, not spells</h3>
+                    <p>I think in steps: understand the question → clarify if needed → fetch the right information → respond → decide whether to escalate. That's how I've been designing the World Vision flows.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>4. Keep the person in mind</h3>
+                    <p>By the time someone reaches support, they're usually already annoyed or anxious. The wording we use, when we pull a human in, and how we admit "I don't know" all matter more than clever phrasing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- First 60 Days -->
+    <section id="first-60" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title centered">What I'd Do in My First 60 Days</h2>
+            <p class="section-subtitle centered">If I joined the AI Experiences team, my plan would be: understand how things actually work today, fix one real flow properly end-to-end, then help turn that into a repeatable pattern.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1-2</div>
+                    <div class="timeline-content">
+                        <h3>Weeks 1–2 – Get a real picture</h3>
+                        <ul>
+                            <li>Sit with CX folks and watch how they use the bot and tools.</li>
+                            <li>Read through transcripts for the top reasons people contact you.</li>
+                            <li>Ask direct questions about your current metrics and dashboards: what you watch, what you ignore, what you don't trust.</li>
+                            <li>Sketch an honest "this is how it actually works right now" map for one or two key flows.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">3-4</div>
+                    <div class="timeline-content">
+                        <h3>Weeks 3–4 – Run one focused experiment</h3>
+                        <ul>
+                            <li>Pick a high-volume flow that obviously isn't great right now.</li>
+                            <li>Propose a small set of changes to the flow / prompts / escalation rules instead of a full rewrite.</li>
+                            <li>Ship those changes with someone on the team and watch what happens.</li>
+                            <li>Compare before/after on escalations, time to resolve, and any clear negative feedback.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">5-8</div>
+                    <div class="timeline-content">
+                        <h3>Weeks 5–8 – Turn it into a pattern</h3>
+                        <ul>
+                            <li>Talk with agents about where the bot creates extra work or confusion.</li>
+                            <li>Suggest a simple way for them to flag interactions that should go into a "fix this" bucket.</li>
+                            <li>Write up a short internal note on what we tried, what changed, and what we'd try next.</li>
+                            <li>If there's time, start a second experiment reusing the same approach.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Contact -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title centered">About Me</h2>
+
+            <div class="about-content">
+                <p>I'm a CS student in Canada who likes building AI systems that have to deal with real people and real constraints: donors, investors, customers, support agents.</p>
+
+                <p style="margin-top: 1.5rem;">Recently that's meant:</p>
+                <ul style="margin-top: 1rem; line-height: 2;">
+                    <li>agent orchestration work at World Vision</li>
+                    <li>modernization agents and financial data pipelines at Hachi AI</li>
+                    <li>AI tools for dealflow at Good News Ventures</li>
+                    <li>and freelance work designing and shipping websites for small businesses</li>
+                </ul>
+
+                <p style="margin-top: 1.5rem;">I care a lot less about cool demos and a lot more about whether a system holds up once people start relying on it.</p>
+
+                <div class="contact-links" style="margin-top: 2rem;">
+                    <a href="mailto:aleeza.jahan8@gmail.com" class="contact-link">Email</a>
+                    <a href="https://aleezajahan.com" class="contact-link">aleezajahan.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
